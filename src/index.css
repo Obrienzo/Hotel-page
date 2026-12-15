@@ -79,6 +79,24 @@
 }
 
 
+.hotel-card {
+  background:
+    radial-gradient(ellipse at 80% 15%, var(--color-terracotta-400), transparent 55%),
+    linear-gradient(to bottom, var(--color-terracotta-500), var(--color-terracotta-700));
+}
+
+.hotel-card {
+  box-shadow:
+    0 12px 24px rgb(161 57 29 / 18%),
+    0 28px 44px rgb(196 93 55 / 22%);
+}
+
+.receipt-card {
+  box-shadow:
+    0 10px 20px rgb(74 56 39 / 8%),
+    0 24px 36px rgb(196 93 55 / 12%);
+}
+
 .hotel-card::after {
   content: url("./assets/images/icon-sun.svg");
   position: absolute;
@@ -93,4 +111,31 @@
   top: 16px;
   inset-inline: 16px;
   border: 1px dashed var(--color-terracotta-400);
+}
+
+.hover::before {
+  content: url("./assets/images/icon-sparkle.svg");
+  padding-right: 15px;
+}
+
+.hover::after {
+  content: url("./assets/images/icon-sparkle.svg");
+  padding-left: 15px;
+}
+
+.cards-wrapper::after {
+  visibility: hidden;
+}
+
+
+@media screen and (min-width: 768px) {
+
+  .cards-wrapper::after {
+    visibility: visible;
+    content: url("./assets/images/illustration-sun.svg");
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
 }

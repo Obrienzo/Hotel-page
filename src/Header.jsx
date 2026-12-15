@@ -36,7 +36,7 @@ function Header() {
             <NavigationControls />
             <div className="hidden lg:m-4 lg:mt-0 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col">
                 <nav>
-                    <ul>
+                    <ul className="flex flex-col gap-1">
                         {pageLinks.map(link => (
                             <NavigationLink
                                 icon={link.icon}

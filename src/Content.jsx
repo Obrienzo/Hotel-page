@@ -10,9 +10,14 @@ function Content() {
   return (
     <main className="p-4 lg:min-h-0 lg:min-w-0 lg:grow lg:overflow-y-auto">
       <Banner />
-      <section className="max-w-3xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-6 mt-8">
-        <HotelCard />
-        <Receipt />
+      <section className="cards-wrapper relative max-w-3xl w-full mx-auto">
+        <div className="group grid grid-cols-1 auto-rows-fr md:grid-cols-2 gap-6 md:gap-1.5 my-14">
+          <HotelCard />
+          <Receipt />
+        </div>
+        <div className="hover hidden md:block absolute -bottom-8 left-1/2 -translate-x-1/2">
+          <span className="uppercase font-dm-mono text-neutral-600 text-xs">hover to fan</span>
+        </div>
       </section>
       <ul className="mt-8 mx-auto grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
         <li>
@@ -50,7 +55,7 @@ function Content() {
                 <span className="text-neutral-600 uppercase">Password</span>
                 <div className="flex items-center gap-1.5">
                   <span>soleil-2026</span>
-                  <button type="button" className="font-dm-mono uppercase text-neutral-500 border border-neutral-400 px-2.5 py-0.5 rounded-xl cursor-pointer">copy</button>
+                  <button type="button" className="font-dm-mono uppercase text-neutral-500 border border-neutral-400 px-2.5 py-0.5 rounded-xl cursor-pointer hover:bg-neutral-400 focus:outline-1 focus:outline-terracotta-600 focus:outline-offset-1">copy</button>
                 </div>
               </div>
             </div>

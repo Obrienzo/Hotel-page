@@ -4,7 +4,7 @@ import closeMenu from "../assets/images/icon-close.svg";
 
 function NavigationControls() {
     return (
-        <div className="flex justify-between items-center m-4 lg:pb-4 lg:border-b lg:border-b-neutral-300">
+        <div className="flex justify-between items-center p-4 lg:p-0 lg:m-4 lg:pb-4 lg:border-b lg:border-b-neutral-300">
             <a href="/index.html">
                 <img src={maisonSoleil} alt="Maison Soleil" />
             </a>
